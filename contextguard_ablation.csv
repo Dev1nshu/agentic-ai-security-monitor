@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1,FPR,AUC,Latency_ms
+ContextGuard-Net (Text-Only Ablation),1.0,1.0,1.0,1.0,0.0,1.0,0.0541
+ContextGuard-Net (Behaviour-Only Ablation),0.97,0.9876,0.952,0.9695,0.012,0.9965,0.0032
+ContextGuard-Net (Dual-Branch Fusion),0.982,0.9959,0.968,0.9817,0.004,0.9996,0.1131

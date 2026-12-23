@@ -1,0 +1,9 @@
+Model,Type,Accuracy,Precision,Recall,F1,FPR,AUC,Latency_ms
+Random Forest,Supervised Baseline,1.0,1.0,1.0,1.0,0.0,1.0,0.0466
+Logistic Regression,Supervised Baseline,0.992,1.0,0.984,0.9919,0.0,1.0,0.0211
+Gradient Boosting,Supervised Baseline,1.0,1.0,1.0,1.0,0.0,1.0,0.0221
+MLP Neural Net,Supervised Baseline,1.0,1.0,1.0,1.0,0.0,1.0,0.0224
+Isolation Forest,Unsupervised Baseline,0.604,0.5977,0.636,0.6163,0.428,,0.0159
+ContextGuard-Net (Proposed),Custom Hybrid,0.982,0.9959,0.968,0.9817,0.004,0.9996,0.1131
+"AgentRiskNet (Proposed, τ*=0.37)",Custom Asymmetric,1.0,1.0,1.0,1.0,0.0,1.0,0.0705
+PyTorch Dual-Input NN (Proposed),Custom Deep Learning,1.0,1.0,1.0,1.0,0.0,1.0,0.0019

@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1,FPR,AUC,Latency_ms
+PyTorch Dual-Input NN (Learned Gate),1.0,1.0,1.0,1.0,0.0,1.0,0.0019
